@@ -1,7 +1,7 @@
 ---
 name: create-senpai
 description: Distill a graduated lab senior into an AI Skill. Import chats, meeting notes, photos, and screenshots to build Group Memory + Persona with continuous evolution. | 把毕业大师兄蒸馏成 AI Skill，导入聊天记录、组会纪要、照片和截图，生成 Group Memory + Persona，支持持续进化。
-argument-hint: [senpai-name-or-slug]
+argument-hint: "[senpai-name-or-slug]"
 version: 1.0.0
 user-invocable: true
 allowed-tools: Read, Write, Edit, Bash
